@@ -1,4 +1,4 @@
-"""Pull FRED series used by the Crypto Flow Monitor into data/liquidity.json (runs on GitHub Actions)."""
+"""Pull FRED series used by the Crypto Flow Monitor into data/liquidity.json (runs on GitHub Actions; uses FRED_API_KEY secret)."""
 import csv, io, json, os, time, urllib.request, datetime
 
 SERIES = ["DFF", "DGS2", "DGS10", "T10YIE", "THREEFYTP10", "WALCL", "WTREGEN", "RRPONTSYD",
